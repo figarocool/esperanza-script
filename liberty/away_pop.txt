@@ -1,0 +1,4 @@
+( Visualizza M&sg ):{ /run liberty\awaymsg.txt }  
+-
+( Torna dal A&way ):{ /torna }  	
+	
